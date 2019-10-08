@@ -10,9 +10,9 @@ Most modern systems of classification are based on evolutionary relationships am
 
 **Plan of Action:**
 1. Literature survey of existing work in the following algorithms: 
- * Distance-Matrix (Neighbour joining, UPGMA)
- * Maximum Parsimony
- * Maximum likelihood
+   * Distance-Matrix (Neighbour joining, UPGMA)
+   * Maximum Parsimony
+   * Maximum likelihood
 2. Formulating the pain points of the project, identify performance measures that need to be compared.
 3. Identify datasets required as input for the algorithms, from PDB - Protein Data Bank and GeneBank.
 4. Data Cleaning, formatting and pre-processing.
