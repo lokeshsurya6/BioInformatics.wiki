@@ -9,12 +9,12 @@
 Most modern systems of classification are based on evolutionary relationships among organisms which is referred to as phylogeny. Classification systems based on phylogeny organize species in ways that reflect how they evolved from their common ancestors. A phylogenetic tree is a diagram that represents evolutionary relationships among organisms. Phylogenetic trees are hypotheses, not definitive facts. The availability of various tree construction algorithms calls for a need to analyze them on the basis of various parameters like run-time, memory consumption. The project intends to investigate algorithms based on Distance-Matrix, Maximum Parsimony and Maximum likelihood. This comparative analysis would help determine the relative effectiveness of these techniques for various datasets.  
 
 **Plan of Action:**
-1. Literature survey of existing work in the area
-2. Formulating the pain points of the project, identify performance measures that need to be compared
-3. Identify datasets required as input for the algorithms
-4. Data Cleaning, formatting and pre-processing 
-5. Explore packages available online [PHYLIP, PHYML] to check for desired algorithmic implementations
-6. Comparative Analysis of time and space complexities of the algorithms, based on the results obtained by running them on identified datasets
+1. Literature survey of existing work in the area.
+2. Formulating the pain points of the project, identify performance measures that need to be compared.
+3. Identify datasets required as input for the algorithms.
+4. Data Cleaning, formatting and pre-processing.
+5. Explore packages available online [PHYLIP, PHYML] to check for desired algorithmic implementations.
+6. Comparative Analysis of time and space complexities of the algorithms, based on the results obtained by running them on identified datasets.
 
 **Work Distribution:**
 
